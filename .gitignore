@@ -1,0 +1,19 @@
+# Maven
+target/
+*.war
+*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Terraform local state (never commit state or secrets)
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
